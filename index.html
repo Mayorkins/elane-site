@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ÉLANE — The Art of Living Well</title>
+<meta name="description" content="ÉLANE is a lifestyle house for modern living: objects, places, rituals and ideas for a life intentionally lived.">
+<meta name="theme-color" content="#11110F">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/sections.css">
+
+<link rel="preload" as="image" href="assets/hero-villa.webp" imagesrcset="assets/hero-villa@800.webp 800w, assets/hero-villa.webp 1536w">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2311110F'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='17' fill='%23F4F1EA' text-anchor='middle'%3EÉ%3C/text%3E%3C/svg%3E">
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Custom cursor (desktop, enabled by JS) -->
+<div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+<div class="cursor-preview" aria-hidden="true"></div>
+
+<!-- ══════════════════════════════ NAVIGATION ══════════════════════════════ -->
+<header class="nav" id="nav">
+  <div class="shell nav__inner">
+    <a class="nav__logo" href="#top" aria-label="ÉLANE — home">ÉLANE</a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a class="nav__link" href="#journal">Journal</a>
+      <a class="nav__link" href="#destinations">Destinations</a>
+      <a class="nav__link" href="#design">Design</a>
+      <a class="nav__link" href="#style">Style</a>
+      <a class="nav__link" href="#wellness">Wellness</a>
+    </nav>
+
+    <div class="nav__actions">
+      <a class="nav__cta" href="#experience" data-cursor="explore">Explore</a>
+      <button class="nav__menu" aria-expanded="false" aria-controls="menu">
+        <span>Menu</span>
+        <span class="nav__burger" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Overlay menu -->
+<div class="menu" id="menu" aria-hidden="true">
+  <div class="shell">
+    <ul class="menu__list">
+      <li class="menu__item"><a class="menu__link" href="#journal">Journal</a></li>
+      <li class="menu__item"><a class="menu__link" href="#destinations">Destinations</a></li>
+      <li class="menu__item"><a class="menu__link" href="#design">Design</a></li>
+      <li class="menu__item"><a class="menu__link" href="#style">Style</a></li>
+      <li class="menu__item"><a class="menu__link" href="#wellness">Wellness</a></li>
+      <li class="menu__item"><a class="menu__link" href="#objects">Objects</a></li>
+    </ul>
+    <div class="menu__foot">
+      <span class="t-label">ÉLANE / Issue 01</span>
+      <span class="t-label">Milan — Amalfi — Copenhagen</span>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
+<section class="hero" id="top" data-parallax-scope>
+  <div class="hero__media">
+    <img class="hero__img" src="assets/hero-villa.webp"
+         srcset="assets/hero-villa@800.webp 800w, assets/hero-villa.webp 1536w"
+         sizes="100vw" width="1536" height="1024" fetchpriority="high" decoding="async"
+         alt="A minimalist Mediterranean villa of pale lime plaster on a cliff above the sea, lit by low golden-hour sun, with a single olive tree on the terrace.">
+  </div>
+
+  <div class="hero__inner shell">
+    <div class="grid hero__grid">
+      <p class="label hero__eyebrow" data-hero-in>ÉLANE / Issue 01</p>
+
+      <h1 class="t-hero hero__title">The Art<br>of Living Well.</h1>
+
+      <div class="hero__aside" data-hero-in>
+        <p class="hero__text">Objects, places, rituals and ideas for a life intentionally lived.</p>
+      </div>
+
+      <div class="hero__actions">
+        <a class="btn btn--on-image" href="#destinations" data-magnetic data-cursor="explore" data-hero-in>
+          Explore the world <span class="btn__arrow" aria-hidden="true">→</span>
+        </a>
+        <button class="btn btn--on-image" data-magnetic data-hero-in>
+          Watch film <span class="btn__arrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+
+      <div class="hero__scroll" data-hero-in aria-hidden="true">
+        <span class="hero__scroll-line"></span>
+        <span class="t-label" style="color:rgba(244,241,234,.6)">Scroll</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════ EDITORIAL INTRO ═════════════════════════ -->
+<section class="section intro" data-nav="light">
+  <div class="shell">
+    <div class="grid intro__grid">
+      <p class="label intro__label reveal">Manifesto — 01</p>
+
+      <h2 class="t-display intro__statement" data-split>
+        Luxury isn't about having more.<br>It's about experiencing better.
+      </h2>
+
+      <div class="intro__support" data-stagger>
+        <p class="t-body reveal">
+          ÉLANE is a house of quiet things. We publish what deserves attention — the
+          building that changes a street, the coat worn for a decade, the hour held
+          back from the day.
+        </p>
+        <hr class="rule reveal">
+        <p class="intro__figure reveal">01</p>
+        <p class="t-label reveal">Established MMXXVI</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════ LIFESTYLE CATEGORIES ══════════════════════ -->
+<section class="section cats" id="categories" data-nav="light">
+  <div class="shell">
+    <div class="cats__head">
+      <h2 class="t-h1" data-split>The world,<br>in four chapters.</h2>
+      <p class="label reveal">Index — 2026</p>
+    </div>
+
+    <div class="grid cats__grid">
+
+      <a class="cat cat--travel" href="#destinations" data-cursor="view">
+        <div class="cat__media img-reveal img-reveal--zoom">
+          <img class="img-reveal__media" src="assets/amalfi@800.webp"
+               srcset="assets/amalfi@800.webp 800w, assets/amalfi.webp 1536w"
+               sizes="(max-width: 640px) 90vw, 42vw" width="1536" height="1024"
+               loading="lazy" decoding="async"
+               alt="Pale ochre houses stacked into the cliffs of the Amalfi coast above a hazy blue sea.">
+        </div>
+        <span class="cat__overlay" aria-hidden="true"></span>
+        <div class="cat__body">
+          <span>
+            <span class="cat__idx">01</span>
+            <h3 class="cat__name">Travel</h3>
+          </span>
+          <span class="cat__arrow" aria-hidden="true">→</span>
+        </div>
+      </a>
+
+      <a class="cat cat--design" href="#design" data-cursor="view">
+        <div class="cat__media img-reveal img-reveal--zoom">
+          <img class="img-reveal__media" src="assets/arch-interior@800.webp"
+               srcset="assets/arch-interior@800.webp 800w, assets/arch-interior.webp 1402w"
+               sizes="(max-width: 640px) 80vw, 50vw" width="1402" height="1122"
+               loading="lazy" decoding="async"
+               alt="A quiet minimalist interior with limestone floors, oak panelling and a single cognac leather lounge chair.">
+        </div>
+        <span class="cat__overlay" aria-hidden="true"></span>
+        <div class="cat__body">
+          <span>
+            <span class="cat__idx">02</span>
+            <h3 class="cat__name">Design</h3>
+          </span>
+          <span class="cat__arrow" aria-hidden="true">→</span>
+        </div>
+      </a>
+
+      <a class="cat cat--style" href="#style" data-cursor="view">
+        <div class="cat__media img-reveal img-reveal--zoom">
+          <img class="img-reveal__media" src="assets/style-01@800.webp"
+               srcset="assets/style-01@800.webp 800w, assets/style-01.webp 1024w"
+               sizes="(max-width: 640px) 78vw, 34vw" width="1024" height="1536"
+               loading="lazy" decoding="async"
+               alt="A figure seen from behind in an oversized cream wool coat, standing in a bare plaster room.">
+        </div>
+        <span class="cat__overlay" aria-hidden="true"></span>
+        <div class="cat__body">
+          <span>
+            <span class="cat__idx">03</span>
+            <h3 class="cat__name">Style</h3>
+          </span>
+          <span class="cat__arrow" aria-hidden="true">→</span>
+        </div>
+      </a>
+
+      <a class="cat cat--wellness" href="#wellness" data-cursor="view">
+        <div class="cat__media img-reveal img-reveal--zoom">
+          <img class="img-reveal__media" src="assets/wellness-morning@800.webp"
+               srcset="assets/wellness-morning@800.webp 800w, assets/wellness-morning.webp 1122w"
+               sizes="(max-width: 640px) 78vw, 42vw" width="1122" height="1402"
+               loading="lazy" decoding="async"
+               alt="Morning light falling in soft bands across rumpled oatmeal linen bedding.">
+        </div>
+        <span class="cat__overlay" aria-hidden="true"></span>
+        <div class="cat__body">
+          <span>
+            <span class="cat__idx">04</span>
+            <h3 class="cat__name">Wellness</h3>
+          </span>
+          <span class="cat__arrow" aria-hidden="true">→</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ DESTINATION ════════════════════════ -->
+<section class="dest" id="destinations" data-parallax-scope>
+  <div class="dest__media">
+    <img class="dest__img" src="assets/amalfi.webp"
+         srcset="assets/amalfi@800.webp 800w, assets/amalfi.webp 1536w"
+         sizes="100vw" width="1536" height="1024" loading="lazy" decoding="async"
+         data-parallax="0.08" data-parallax-x="0.03"
+         alt="The Amalfi coastline at late afternoon, terraced cliffs falling into a hazy Tyrrhenian sea.">
+  </div>
+
+  <div class="dest__top">
+    <div class="shell" style="display:flex; justify-content:space-between; gap:20px;">
+      <span class="label" style="color:rgba(244,241,234,.72)">Destination — 01</span>
+      <span class="t-label" style="color:rgba(244,241,234,.72)">43° 20′ N</span>
+    </div>
+  </div>
+
+  <div class="dest__content">
+    <div class="shell">
+      <div class="grid dest__grid">
+        <div class="dest__coords" data-stagger>
+          <span class="dest__coord-lg reveal">Amalfi Coast</span>
+          <span class="t-label reveal" style="color:rgba(244,241,234,.7)">Italy</span>
+          <span class="t-label reveal" style="color:rgba(244,241,234,.7)">43° 20′ N / 14° 36′ E</span>
+        </div>
+
+        <h2 class="t-display dest__title" data-split>Where architecture<br>meets the sea.</h2>
+
+        <div class="dest__cta">
+          <a class="btn btn--on-image" href="#experience" data-magnetic data-cursor="explore">
+            Discover <span class="btn__arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ ARCHITECTURE ════════════════════════ -->
+<section class="section arch" id="design" data-nav="light">
+  <div class="shell">
+    <div class="grid arch__grid">
+
+      <div class="arch__head">
+        <p class="label reveal" style="margin-bottom:var(--space-sm)">Architecture — Project 07</p>
+        <h2 class="t-display" data-split>Spaces that change<br>the way we feel.</h2>
+      </div>
+
+      <div class="arch__meta reveal">
+        <div class="meta">
+          <div class="meta__row"><span class="meta__key">Project</span><span class="meta__val">07</span></div>
+          <div class="meta__row"><span class="meta__key">Location</span><span class="meta__val">Milan, Italy</span></div>
+          <div class="meta__row"><span class="meta__key">Material</span><span class="meta__val">Stone + Oak</span></div>
+          <div class="meta__row"><span class="meta__key">Year</span><span class="meta__val">2026</span></div>
+        </div>
+      </div>
+
+      <figure class="arch__main img-reveal">
+        <img class="img-reveal__media" src="assets/arch-exterior.webp"
+             srcset="assets/arch-exterior@800.webp 800w, assets/arch-exterior.webp 1024w"
+             sizes="(max-width: 640px) 92vw, 58vw" width="1024" height="1536"
+             loading="lazy" decoding="async"
+             alt="A contemporary Milan facade of honed travertine panels with a deep oak-slatted screen recessed into one bay.">
+      </figure>
+
+      <figure class="arch__side img-reveal" data-delay="0.15">
+        <img class="img-reveal__media" src="assets/arch-interior@800.webp"
+             srcset="assets/arch-interior@800.webp 800w, assets/arch-interior.webp 1402w"
+             sizes="(max-width: 640px) 60vw, 30vw" width="1402" height="1122"
+             loading="lazy" decoding="async"
+             alt="Interior of the same project: limestone floor, oak panelling and a sculptural leather lounge chair.">
+      </figure>
+
+      <div class="arch__caption reveal">
+        <p class="t-body">
+          A stone envelope, an oak lining, and one deep opening that moves a band of
+          light across the floor over the course of a day. The building has no gesture
+          to make. It simply gets the light right.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ STYLE ═══════════════════════════ -->
+<section class="section style section--char" id="style">
+  <div class="shell">
+    <div class="grid style__grid">
+
+      <h2 class="t-display style__title" data-split>Less,<br>but better.</h2>
+
+      <p class="t-lead style__lead reveal">
+        A wardrobe measured in decades, not seasons. Fewer pieces, chosen slowly,
+        made by people who sign their work.
+      </p>
+
+      <figure class="style__a img-reveal img-reveal--left">
+        <img class="img-reveal__media" src="assets/style-01@800.webp"
+             srcset="assets/style-01@800.webp 800w, assets/style-01.webp 1024w"
+             sizes="(max-width: 640px) 60vw, 32vw" width="1024" height="1536"
+             loading="lazy" decoding="async"
+             alt="Full-length editorial portrait from behind: an oversized cream wool coat over wide ivory trousers.">
+      </figure>
+
+      <figure class="style__b img-reveal" data-delay="0.1">
+        <img class="img-reveal__media" src="assets/style-02@800.webp"
+             srcset="assets/style-02@800.webp 800w, assets/style-02.webp 1122w"
+             sizes="(max-width: 640px) 70vw, 40vw" width="1122" height="1402"
+             loading="lazy" decoding="async"
+             alt="Folded cashmere in bone and oatmeal with a length of ivory silk falling over a plaster ledge.">
+      </figure>
+
+      <figure class="style__c img-reveal" data-delay="0.2">
+        <img class="img-reveal__media" src="assets/object-bag@800.webp"
+             srcset="assets/object-bag@800.webp 706w, assets/object-bag.webp 706w"
+             sizes="(max-width: 640px) 50vw, 24vw" width="706" height="1024"
+             loading="lazy" decoding="async"
+             alt="A structured tan Italian leather tote standing on honed travertine.">
+      </figure>
+
+      <div class="style__index" data-stagger>
+        <p class="label reveal" style="margin-bottom:var(--space-sm)">The edit — Autumn 2026</p>
+
+        <a class="style__row reveal" href="#objects" data-preview="assets/style-01@800.webp" data-cursor="view">
+          <span class="style__row-name">The Coat</span>
+          <span class="style__row-meta">Double cashmere / Italy</span>
+        </a>
+        <a class="style__row reveal" href="#objects" data-preview="assets/style-02@800.webp" data-cursor="view">
+          <span class="style__row-name">The Knit</span>
+          <span class="style__row-meta">Mongolian cashmere</span>
+        </a>
+        <a class="style__row reveal" href="#objects" data-preview="assets/object-bag@800.webp" data-cursor="view">
+          <span class="style__row-name">The Bag</span>
+          <span class="style__row-meta">Vegetable-tanned leather</span>
+        </a>
+        <a class="style__row reveal" href="#objects" data-preview="assets/object-watch@800.webp" data-cursor="view">
+          <span class="style__row-name">The Watch</span>
+          <span class="style__row-meta">Mechanical / 38mm</span>
+        </a>
+      </div>
+
+      <div class="style__note reveal">
+        <p class="t-body">
+          Photographed in Milan by Anaïs Ferrand. Styling by the ÉLANE studio.
+          Nothing in this edit was made in a quantity greater than four hundred.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ WELLNESS ══════════════════════════ -->
+<section class="section well" id="wellness" data-nav="light">
+  <div class="shell">
+    <div class="well__intro">
+      <div class="cats__head">
+        <h2 class="t-display" data-split>The shape<br>of a good day.</h2>
+        <p class="t-lead reveal">
+          Four movements, repeated until they become a life. Scroll to follow the day.
+        </p>
+      </div>
+    </div>
+
+    <div class="well__viewport">
+      <div class="well__track">
+
+        <article class="well__panel">
+          <div class="well__panel-idx">
+            <span class="t-label t-gold">01</span>
+            <h3 class="well__panel-title">Morning</h3>
+          </div>
+          <figure class="well__panel-media img-reveal img-reveal--zoom">
+            <img class="img-reveal__media" src="assets/wellness-morning@800.webp"
+                 srcset="assets/wellness-morning@800.webp 800w, assets/wellness-morning.webp 1122w"
+                 sizes="(max-width: 900px) 60vw, 34vw" width="1122" height="1402"
+                 loading="lazy" decoding="async"
+                 alt="Low morning sun through a sheer curtain, falling in bands across linen bedding.">
+          </figure>
+          <p class="well__panel-text">Light before screens. The first hour belongs to no one else.</p>
+        </article>
+
+        <article class="well__panel">
+          <div class="well__panel-idx">
+            <span class="t-label t-gold">02</span>
+            <h3 class="well__panel-title">Movement</h3>
+          </div>
+          <figure class="well__panel-media img-reveal img-reveal--zoom">
+            <img class="img-reveal__media" src="assets/hero-villa@800.webp"
+                 srcset="assets/hero-villa@800.webp 800w, assets/hero-villa.webp 1536w"
+                 sizes="(max-width: 900px) 60vw, 34vw" width="1536" height="1024"
+                 loading="lazy" decoding="async"
+                 alt="A long stone terrace above the sea in warm low sunlight, an olive tree at its end.">
+          </figure>
+          <p class="well__panel-text">Not exercise. Walking somewhere worth arriving at.</p>
+        </article>
+
+        <article class="well__panel">
+          <div class="well__panel-idx">
+            <span class="t-label t-gold">03</span>
+            <h3 class="well__panel-title">Rest</h3>
+          </div>
+          <figure class="well__panel-media img-reveal img-reveal--zoom">
+            <img class="img-reveal__media" src="assets/style-02@800.webp"
+                 srcset="assets/style-02@800.webp 800w, assets/style-02.webp 1122w"
+                 sizes="(max-width: 900px) 60vw, 34vw" width="1122" height="1402"
+                 loading="lazy" decoding="async"
+                 alt="Softly folded cashmere and silk on a warm grey plaster surface in raking light.">
+          </figure>
+          <p class="well__panel-text">An afternoon with nothing scheduled inside it.</p>
+        </article>
+
+        <article class="well__panel">
+          <div class="well__panel-idx">
+            <span class="t-label t-gold">04</span>
+            <h3 class="well__panel-title">Renew</h3>
+          </div>
+          <figure class="well__panel-media img-reveal img-reveal--zoom">
+            <img class="img-reveal__media" src="assets/wellness-water@800.webp"
+                 srcset="assets/wellness-water@800.webp 800w, assets/wellness-water.webp 1122w"
+                 sizes="(max-width: 900px) 60vw, 34vw" width="1122" height="1402"
+                 loading="lazy" decoding="async"
+                 alt="A monolithic travertine bathing pool holding still water, lit by one high shaft of daylight.">
+          </figure>
+          <p class="well__panel-text">Water, stone, silence. The oldest technology we have.</p>
+        </article>
+
+      </div>
+      <div class="well__progress" aria-hidden="true"><span class="well__progress-bar"></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ JOURNAL ═══════════════════════════ -->
+<section class="section journal" id="journal" data-nav="light">
+  <div class="shell">
+
+    <div class="journal__head">
+      <h2 class="t-display" data-split>The Journal</h2>
+      <a class="btn" href="#journal" data-magnetic>All stories <span class="btn__arrow" aria-hidden="true">→</span></a>
+    </div>
+
+    <article class="grid journal__feature">
+      <a class="journal__feature-media img-reveal img-reveal--zoom" href="#journal" data-cursor="view" aria-label="Read: Why modern luxury is becoming quieter">
+        <img class="img-reveal__media" src="assets/arch-interior.webp"
+             srcset="assets/arch-interior@800.webp 800w, assets/arch-interior.webp 1402w"
+             sizes="(max-width: 640px) 92vw, 62vw" width="1402" height="1122"
+             loading="lazy" decoding="async"
+             alt="A restrained interior in limestone and oak, empty but for one leather chair and a ceramic vessel.">
+      </a>
+
+      <div class="journal__feature-body" data-stagger>
+        <span class="article__cat reveal">Culture — Feature</span>
+        <h3 class="t-h1 reveal" style="font-family:var(--font-display); font-weight:400;">
+          Why modern luxury is becoming quieter.
+        </h3>
+        <p class="t-body reveal">
+          The loudest decade in the history of taste is over. What replaced it is
+          harder to photograph and much harder to fake: material, proportion, and
+          the confidence to leave a thing unbranded.
+        </p>
+        <div class="article__meta reveal"><span>Issue 01</span><span>—</span><span>12 min read</span></div>
+      </div>
+    </article>
+
+    <div class="grid journal__list" data-stagger>
+
+      <article class="journal__item article reveal">
+        <a class="article__media img-reveal img-reveal--zoom" href="#design" data-cursor="view">
+          <img class="img-reveal__media" src="assets/arch-exterior@800.webp"
+               srcset="assets/arch-exterior@800.webp 800w, assets/arch-exterior.webp 1024w"
+               sizes="(max-width: 640px) 92vw, 30vw" width="1024" height="1536"
+               loading="lazy" decoding="async"
+               alt="A travertine and oak facade photographed frontally in soft daylight.">
+        </a>
+        <span class="article__cat">Architecture</span>
+        <h3 class="article__title">The return of the load-bearing wall.</h3>
+        <div class="article__meta"><span>8 min read</span></div>
+      </article>
+
+      <article class="journal__item article reveal">
+        <a class="article__media img-reveal img-reveal--zoom" href="#destinations" data-cursor="view">
+          <img class="img-reveal__media" src="assets/amalfi@800.webp"
+               srcset="assets/amalfi@800.webp 800w, assets/amalfi.webp 1536w"
+               sizes="(max-width: 640px) 92vw, 30vw" width="1536" height="1024"
+               loading="lazy" decoding="async"
+               alt="Terraced lemon groves and pale houses above the sea on the Amalfi coast.">
+        </a>
+        <span class="article__cat">Travel</span>
+        <h3 class="article__title">Six days on the coast, without a plan.</h3>
+        <div class="article__meta"><span>6 min read</span></div>
+      </article>
+
+      <article class="journal__item article reveal">
+        <a class="article__media img-reveal img-reveal--zoom" href="#style" data-cursor="view">
+          <img class="img-reveal__media" src="assets/style-01@800.webp"
+               srcset="assets/style-01@800.webp 800w, assets/style-01.webp 1024w"
+               sizes="(max-width: 640px) 92vw, 30vw" width="1024" height="1536"
+               loading="lazy" decoding="async"
+               alt="A cream wool coat photographed from behind against a bare plaster wall.">
+        </a>
+        <span class="article__cat">Culture</span>
+        <h3 class="article__title">On owning one very good coat.</h3>
+        <div class="article__meta"><span>4 min read</span></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ CURATED OBJECTS ═══════════════════════ -->
+<section class="section objects" id="objects" data-nav="light">
+  <div class="shell">
+
+    <div class="objects__head cats__head">
+      <h2 class="t-display" data-split>Curated<br>objects.</h2>
+      <p class="t-lead reveal">Five things worth the shelf they sit on.</p>
+    </div>
+
+    <div class="grid objects__grid">
+
+      <figure class="object object--1">
+        <div class="object__media img-reveal img-reveal--zoom">
+          <img class="img-reveal__media" src="assets/object-watch@800.webp"
+               srcset="assets/object-watch@800.webp 675w, assets/object-watch.webp 675w"
+               sizes="(max-width: 640px) 46vw, 24vw" width="675" height="840"
+               loading="lazy" decoding="async"
+               alt="A slim gold mechanical wristwatch on a tobacco leather strap, lying on travertine.">
+        </div>
+        <figcaption>
+          <span class="object__idx">Object 01</span>
+          <h3 class="object__name">Mechanical Watch</h3>
+          <p class="object__desc">Swiss movement / 38mm / tobacco strap</p>
+        </figcaption>
+      </figure>
+
+      <figure class="object object--2">
+        <div class="object__media img-reveal img-reveal--zoom" >
+          <img class="img-reveal__media" src="assets/object-chair@800.webp"
+               srcset="assets/object-chair@800.webp 800w, assets/object-chair.webp 911w"
+               sizes="(max-width: 640px) 46vw, 32vw" width="911" height="921"
+               loading="lazy" decoding="async"
+               alt="A sculptural mid-century lounge chair in cognac leather with a slim oak frame.">
+        </div>
+        <figcaption>
+          <span class="object__idx">Object 02</span>
+          <h3 class="object__name">Lounge Chair</h3>
+          <p class="object__desc">Oak frame / aniline leather / Denmark</p>
+        </figcaption>
+      </figure>
+
+      <figure class="object object--3">
+        <div class="object__media img-reveal img-reveal--zoom">
+          <img class="img-reveal__media" src="assets/object-perfume@800.webp"
+               srcset="assets/object-perfume@800.webp 615w, assets/object-perfume.webp 615w"
+               sizes="(max-width: 640px) 46vw, 24vw" width="615" height="922"
+               loading="lazy" decoding="async"
+               alt="A heavy faceted glass perfume flacon of pale amber liquid with a brushed gold cap.">
+        </div>
+        <figcaption>
+          <span class="object__idx">Object 03</span>
+          <h3 class="object__name">Eau de Parfum</h3>
+          <p class="object__desc">Fig, cedar, salt / 100ml</p>
+        </figcaption>
+      </figure>
+
+      <figure class="object object--4">
+        <div class="object__media img-reveal img-reveal--zoom">
+          <img class="img-reveal__media" src="assets/object-ceramic@800.webp"
+               srcset="assets/object-ceramic@800.webp 676w, assets/object-ceramic.webp 676w"
+               sizes="(max-width: 640px) 46vw, 34vw" width="676" height="1024"
+               loading="lazy" decoding="async"
+               alt="An abstract hand-thrown sculpture in matte bone-white stoneware.">
+        </div>
+        <figcaption>
+          <span class="object__idx">Object 04</span>
+          <h3 class="object__name">Handcrafted Ceramic</h3>
+          <p class="object__desc">Stoneware / unglazed / one of nine</p>
+        </figcaption>
+      </figure>
+
+      <figure class="object object--5">
+        <div class="object__media img-reveal img-reveal--zoom">
+          <img class="img-reveal__media" src="assets/object-bag@800.webp"
+               srcset="assets/object-bag@800.webp 706w, assets/object-bag.webp 706w"
+               sizes="(max-width: 640px) 92vw, 40vw" width="706" height="1024"
+               loading="lazy" decoding="async"
+               alt="A structured tan Italian leather tote with minimal hardware.">
+        </div>
+        <figcaption>
+          <span class="object__idx">Object 05</span>
+          <h3 class="object__name">Italian Leather Tote</h3>
+          <p class="object__desc">Vegetable-tanned / unlined / Florence</p>
+        </figcaption>
+      </figure>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ EXPERIENCE ══════════════════════════ -->
+<section class="exp" id="experience" data-parallax-scope>
+  <div class="exp__media">
+    <img class="exp__img" src="assets/hero-villa.webp"
+         srcset="assets/hero-villa@800.webp 800w, assets/hero-villa.webp 1536w"
+         sizes="100vw" width="1536" height="1024" loading="lazy" decoding="async"
+         data-parallax="0.06"
+         alt="The villa terrace at golden hour, its stone parapet running out toward an open sea.">
+  </div>
+
+  <div class="exp__panel-wrap">
+    <div class="shell" style="width:100%">
+      <div class="glass exp__panel reveal">
+        <span class="label" style="color:rgba(244,241,234,.8)">The ÉLANE Experience</span>
+        <h2 class="exp__panel-title">Private Villa,<br>Amalfi Coast</h2>
+        <div class="exp__panel-rows">
+          <div class="exp__panel-row"><span>Collection</span><span>2026</span></div>
+          <div class="exp__panel-row"><span>Sleeps</span><span>Eight</span></div>
+          <div class="exp__panel-row"><span>Availability</span><span>May — October</span></div>
+        </div>
+        <a class="btn btn--on-image" href="#membership" data-magnetic data-cursor="explore" style="margin-top:8px">
+          Discover experience <span class="btn__arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ MANIFESTO ══════════════════════════ -->
+<section class="section manifesto section--dark">
+  <div class="shell manifesto__inner">
+    <p class="label" style="justify-self:center">ÉLANE — Manifesto</p>
+
+    <h2 class="t-display manifesto__title" data-split>We believe luxury<br>is time well spent.</h2>
+
+    <div class="manifesto__values" data-stagger data-stagger="0.12">
+      <span class="manifesto__value reveal">Good design</span>
+      <span class="manifesto__value reveal">Good company</span>
+      <span class="manifesto__value reveal">Good places</span>
+      <span class="manifesto__value reveal">Good stories</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ MEMBERSHIP ══════════════════════════ -->
+<section class="section news" id="membership" data-nav="light">
+  <div class="shell">
+    <div class="grid news__grid">
+
+      <div class="news__head">
+        <p class="label reveal" style="margin-bottom:var(--space-sm)">Membership</p>
+        <h2 class="t-display" data-split>Enter the world<br>of ÉLANE.</h2>
+      </div>
+
+      <div class="news__form-wrap" data-stagger>
+        <p class="t-lead reveal" style="margin-bottom:var(--space-md)">
+          Stories, destinations, objects and experiences worth discovering.
+        </p>
+
+        <form class="news__row reveal" id="news-form" novalidate>
+          <label class="field">
+            <span class="visually-hidden">Email address</span>
+            <input class="field__input" type="email" name="email" placeholder="Email address"
+                   autocomplete="email" required>
+            <span class="field__line" aria-hidden="true"></span>
+          </label>
+          <button class="btn btn--solid" type="submit" data-magnetic data-cursor="explore">
+            Join ÉLANE <span class="btn__arrow" aria-hidden="true">→</span>
+          </button>
+          <p class="news__status" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="news__fine reveal">One letter each month. No forwarding, ever.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ FINAL CINEMATIC ═══════════════════════ -->
+<section class="final" data-parallax-scope>
+  <div class="final__media">
+    <img class="final__img" src="assets/amalfi.webp"
+         srcset="assets/amalfi@800.webp 800w, assets/amalfi.webp 1536w"
+         sizes="100vw" width="1536" height="1024" loading="lazy" decoding="async"
+         data-scale-in="1.12"
+         alt="The Amalfi coast in late light, cliffs and sea receding into haze.">
+  </div>
+
+  <div class="shell final__inner">
+    <p class="final__mark reveal">ÉLANE</p>
+    <p class="t-lead final__line reveal" style="color:rgba(244,241,234,.86)">
+      The world is worth experiencing beautifully.
+    </p>
+    <a class="btn btn--on-image reveal" href="#top" data-magnetic data-cursor="explore">
+      Explore ÉLANE <span class="btn__arrow" aria-hidden="true">→</span>
+    </a>
+  </div>
+</section>
+
+</main>
+
+<!-- ════════════════════════════ FOOTER ════════════════════════════ -->
+<footer class="foot section--dark">
+  <div class="shell">
+    <div class="grid foot__grid">
+
+      <div class="foot__brand">
+        <span class="foot__mark">ÉLANE</span>
+        <p class="t-body" style="max-width:30ch">
+          A lifestyle house for modern living. Published from Milan, four times a year.
+        </p>
+      </div>
+
+      <div class="foot__col">
+        <h3>Sections</h3>
+        <a href="#journal">Journal</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#design">Design</a>
+        <a href="#style">Style</a>
+      </div>
+
+      <div class="foot__col">
+        <h3>House</h3>
+        <a href="#membership">Membership</a>
+        <a href="#experience">Experiences</a>
+        <a href="#objects">Objects</a>
+        <a href="#top">About</a>
+      </div>
+
+      <div class="foot__col">
+        <h3>Connect</h3>
+        <a href="#top">Instagram</a>
+        <a href="#top">Pinterest</a>
+        <a href="#membership">Newsletter</a>
+        <a href="#top">Contact</a>
+      </div>
+
+    </div>
+
+    <div class="foot__bottom">
+      <span>© 2026 ÉLANE. All rights reserved.</span>
+      <div class="foot__legal">
+        <a href="#top">Privacy</a>
+        <a href="#top">Terms</a>
+        <a href="#top">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

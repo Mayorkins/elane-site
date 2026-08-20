@@ -1,0 +1,121 @@
+/* ==========================================================================
+   ÉLANE — Design tokens
+   Single source of truth. Nothing below this file hard-codes a value.
+   ========================================================================== */
+
+:root {
+  /* ---- Colour ---------------------------------------------------------- */
+  --color-ink:       #11110F;
+  --color-charcoal:  #191815;
+  --color-ivory:     #F4F1EA;
+  --color-sand:      #D8D0C3;
+  --color-olive:     #6C7057;
+  --color-gold:      #B69A63;
+  --color-white:     #FFFFFF;
+
+  /* Derived — tints of the palette, never new hues */
+  --ink-70:      rgba(17, 17, 15, 0.70);
+  --ink-45:      rgba(17, 17, 15, 0.45);
+  --ink-16:      rgba(17, 17, 15, 0.16);
+  --ink-08:      rgba(17, 17, 15, 0.08);
+
+  --ivory-72:    rgba(244, 241, 234, 0.72);
+  --ivory-52:    rgba(244, 241, 234, 0.52);
+  --ivory-28:    rgba(244, 241, 234, 0.28);
+  --ivory-14:    rgba(244, 241, 234, 0.14);
+
+  --sand-40:     rgba(216, 208, 195, 0.40);
+
+  /* Semantic surfaces */
+  --surface-light:      var(--color-ivory);
+  --surface-dark:       var(--color-ink);
+  --surface-dark-alt:   var(--color-charcoal);
+
+  --text-on-light:      var(--color-ink);
+  --text-on-light-mute: rgba(17, 17, 15, 0.62);
+  --text-on-dark:       var(--color-ivory);
+  --text-on-dark-mute:  rgba(244, 241, 234, 0.64);
+
+  --rule-on-light:      rgba(17, 17, 15, 0.14);
+  --rule-on-dark:       rgba(244, 241, 234, 0.18);
+
+  /* ---- Typography ------------------------------------------------------ */
+  --font-display: "Bodoni Moda", "Didot", "Bodoni MT", "Playfair Display",
+                  Georgia, "Times New Roman", serif;
+  --font-body:    "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue",
+                  "Segoe UI", Arial, sans-serif;
+
+  /* Fluid scale — 375px floor, 1440px ceiling */
+  --fs-hero:    clamp(3.25rem, 10.5vw, 11.5rem);
+  --fs-display: clamp(2.5rem,  6.6vw,  6.75rem);
+  --fs-h1:      clamp(2.1rem,  4.6vw,  4.25rem);
+  --fs-h2:      clamp(1.65rem, 3.1vw,  2.85rem);
+  --fs-h3:      clamp(1.2rem,  1.7vw,  1.6rem);
+  --fs-lead:    clamp(1.0625rem, 1.15vw, 1.3rem);
+  --fs-body:    clamp(0.95rem, 0.95vw, 1.0625rem);
+  --fs-small:   0.875rem;
+  --fs-label:   0.6875rem;
+
+  /* Display type needs tight leading; body needs air */
+  --lh-hero:    0.86;
+  --lh-display: 0.94;
+  --lh-heading: 1.06;
+  --lh-body:    1.62;
+
+  --ls-hero:    -0.035em;
+  --ls-display: -0.028em;
+  --ls-heading: -0.02em;
+  --ls-body:    -0.005em;
+  --ls-label:   0.24em;
+
+  /* ---- Layout ---------------------------------------------------------- */
+  --max-width:  1440px;
+  --gutter:     clamp(24px, 5vw, 80px);
+  --grid-cols:  12;
+  --grid-gap:   clamp(16px, 1.8vw, 28px);
+
+  /* Vertical rhythm */
+  --space-2xs:  clamp(8px, 1vw, 12px);
+  --space-xs:   clamp(12px, 1.4vw, 18px);
+  --space-sm:   clamp(20px, 2.2vw, 32px);
+  --space-md:   clamp(32px, 3.6vw, 56px);
+  --space-lg:   clamp(56px, 6vw, 96px);
+  --space-xl:   clamp(80px, 9vw, 148px);
+  --section-y:  clamp(96px, 11vw, 190px);
+
+  /* ---- Motion ---------------------------------------------------------- */
+  /* Long, weighted easing — nothing should feel snappy */
+  --ease-out:   cubic-bezier(0.16, 1, 0.30, 1);
+  --ease-io:    cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-mask:  cubic-bezier(0.77, 0, 0.175, 1);
+
+  --dur-fast:   0.6s;
+  --dur-base:   0.9s;
+  --dur-slow:   1.2s;
+
+  --z-cursor:   9999;
+  --z-nav:      1000;
+  --z-preview:  900;
+}
+
+/* Tablet — 8 columns */
+@media (max-width: 1024px) {
+  :root { --grid-cols: 8; }
+}
+
+/* Mobile — 4 columns */
+@media (max-width: 640px) {
+  :root {
+    --grid-cols: 4;
+    --grid-gap: 14px;
+    /* Mobile gets its own, smaller display scale — not shrunken desktop type */
+    --fs-hero:    clamp(2.75rem, 13vw, 4rem);
+    --fs-display: clamp(2.1rem, 9.5vw, 3rem);
+    --fs-h1:      clamp(1.85rem, 8vw, 2.5rem);
+    --fs-h2:      clamp(1.4rem, 6vw, 1.9rem);
+    --lh-hero:    0.94;
+    --lh-display: 1.0;
+    --fs-label:   0.75rem;   /* 11px is too small on a phone */
+    --ls-label:   0.2em;
+  }
+}
